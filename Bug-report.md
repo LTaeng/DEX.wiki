@@ -2,3 +2,7 @@
 [1. 초기 유동성을 공급할 때 비율 설정이 불가능한 문제](https://github.com/LTaeng/DEX/wiki/1.-%EC%B4%88%EA%B8%B0-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%EA%B3%B5%EA%B8%89%ED%95%A0-%EB%95%8C-%EB%B9%84%EC%9C%A8-%EC%84%A4%EC%A0%95%EC%9D%B4-%EB%B6%88%EA%B0%80%EB%8A%A5%ED%95%9C-%EB%AC%B8%EC%A0%9C)
 
 [2. 유동성을 제거할 때 지정된 것 이상의 토큰을 탈취할 수 있는 문제](https://github.com/LTaeng/DEX/wiki/2.-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%EC%A0%9C%EA%B1%B0%ED%95%A0-%EB%95%8C-%EC%A7%80%EC%A0%95%EB%90%9C-%EA%B2%83-%EC%9D%B4%EC%83%81%EC%9D%98-%ED%86%A0%ED%81%B0%EC%9D%84-%ED%83%88%EC%B7%A8%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+
+[3. 수수료를 10% 떼어가는 문제](https://github.com/LTaeng/DEX/wiki/3.-%EC%88%98%EC%88%98%EB%A3%8C%EB%A5%BC-10%25-%EB%96%BC%EC%96%B4%EA%B0%80%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+
+
