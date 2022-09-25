@@ -20,3 +20,5 @@
 [2. swap 시에 minimum 이 작동하지 않는 문제](https://github.com/LTaeng/DEX/wiki/2.-swap-%EC%8B%9C%EC%97%90-minimum-%EC%9D%B4-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 
 [3. 초기 유동성을 공급할 때 비율 설정이 불가능한 문제](https://github.com/LTaeng/DEX/wiki/3.-%EC%B4%88%EA%B8%B0-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%EA%B3%B5%EA%B8%89%ED%95%A0-%EB%95%8C-%EB%B9%84%EC%9C%A8-%EC%84%A4%EC%A0%95%EC%9D%B4-%EB%B6%88%EA%B0%80%EB%8A%A5%ED%95%9C-%EB%AC%B8%EC%A0%9C)
+
+[4. 유동성을 제거할 때 최소 설정 문제](https://github.com/LTaeng/DEX/wiki/4.-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%EC%A0%9C%EA%B1%B0%ED%95%A0-%EB%95%8C-%EC%B5%9C%EC%86%8C-%EC%84%A4%EC%A0%95-%EB%AC%B8%EC%A0%9C)
