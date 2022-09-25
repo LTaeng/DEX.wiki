@@ -6,10 +6,17 @@
 [3. 수수료를 10% 떼어가는 문제](https://github.com/LTaeng/DEX/wiki/3.-%EC%88%98%EC%88%98%EB%A3%8C%EB%A5%BC-10%25-%EB%96%BC%EC%96%B4%EA%B0%80%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 
 
-# [practice_DEX](https://github.com/procfs-web3/practice_DEX)
+# [procfs-web3](https://github.com/procfs-web3/practice_DEX)
 
 [1. 가스 낭비](https://github.com/LTaeng/DEX/wiki/1.-%EA%B0%80%EC%8A%A4-%EB%82%AD%EB%B9%84)
 
 [2. 수수료를 두 번 지급하는 문제 & 부분 유동성 제거 불가능 문제](https://github.com/LTaeng/DEX/wiki/2.-%EC%88%98%EC%88%98%EB%A3%8C%EB%A5%BC-%EB%91%90-%EB%B2%88-%EC%A7%80%EA%B8%89%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C-&-%EB%B6%80%EB%B6%84-%EC%9C%A0%EB%8F%99%EC%84%B1-%EC%A0%9C%EA%B1%B0-%EB%B6%88%EA%B0%80%EB%8A%A5-%EB%AC%B8%EC%A0%9C)
 
 
+# [Eunyeong2](https://github.com/Eunyeong2/DEX)
+
+[1. 수수료 없이 swap할 수 있는 문제](https://github.com/LTaeng/DEX/wiki/1.-%EC%88%98%EC%88%98%EB%A3%8C-%EC%97%86%EC%9D%B4-swap%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+
+[2. swap 시에 minimum 이 작동하지 않는 문제](https://github.com/LTaeng/DEX/wiki/2.-swap-%EC%8B%9C%EC%97%90-minimum-%EC%9D%B4-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C)
+
+[3. 초기 유동성을 공급할 때 비율 설정이 불가능한 문제](https://github.com/LTaeng/DEX/wiki/3.-%EC%B4%88%EA%B8%B0-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%EA%B3%B5%EA%B8%89%ED%95%A0-%EB%95%8C-%EB%B9%84%EC%9C%A8-%EC%84%A4%EC%A0%95%EC%9D%B4-%EB%B6%88%EA%B0%80%EB%8A%A5%ED%95%9C-%EB%AC%B8%EC%A0%9C)
