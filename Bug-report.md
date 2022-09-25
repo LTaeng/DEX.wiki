@@ -43,5 +43,13 @@
 [2. 유동성을 제거할 때 최소 설정 문제](https://github.com/LTaeng/DEX/wiki/2.-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%EC%A0%9C%EA%B1%B0%ED%95%A0-%EB%95%8C-%EC%B5%9C%EC%86%8C-%EC%84%A4%EC%A0%95-%EB%AC%B8%EC%A0%9C-(Kkyung123))
 
 
+# [dh-yunjin](https://github.com/dh-yunjin/practice_DeFi/tree/main/DEX)
+
+[1. swap 시 토큰을 전달 받지 않는 문제](https://github.com/LTaeng/DEX/wiki/1.-swap-%EC%8B%9C-%ED%86%A0%ED%81%B0%EC%9D%84-%EC%A0%84%EB%8B%AC-%EB%B0%9B%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AC%B8%EC%A0%9C-(dh-yunjin))
+
+
+
+
+
 
 
