@@ -6,3 +6,7 @@
 [3. 수수료를 10% 떼어가는 문제](https://github.com/LTaeng/DEX/wiki/3.-%EC%88%98%EC%88%98%EB%A3%8C%EB%A5%BC-10%25-%EB%96%BC%EC%96%B4%EA%B0%80%EB%8A%94-%EB%AC%B8%EC%A0%9C)
 
 
+# [practice_DEX](https://github.com/procfs-web3/practice_DEX)
+
+[1. 가스 낭비](https://github.com/LTaeng/DEX/wiki/1.-%EA%B0%80%EC%8A%A4-%EB%82%AD%EB%B9%84)
+
