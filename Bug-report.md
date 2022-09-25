@@ -49,7 +49,7 @@
 
 [2. 유동성을 추가할 때 LP 토큰을 원하는 만큼 가져갈 수 있는 문제](https://github.com/LTaeng/DEX/wiki/2.-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%EC%B6%94%EA%B0%80%ED%95%A0-%EB%95%8C-LP-%ED%86%A0%ED%81%B0%EC%9D%84-%EC%9B%90%ED%95%98%EB%8A%94-%EB%A7%8C%ED%81%BC-%EA%B0%80%EC%A0%B8%EA%B0%88-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C-(dh-yunjin))
 
-
+[3. 유동성을 회수할 때 LP 토큰을 원하는 만큼 가져갈 수 있는 문제](https://github.com/LTaeng/DEX/wiki/3.-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%ED%9A%8C%EC%88%98%ED%95%A0-%EB%95%8C-LP-%ED%86%A0%ED%81%B0%EC%9D%84-%EC%9B%90%ED%95%98%EB%8A%94-%EB%A7%8C%ED%81%BC-%EA%B0%80%EC%A0%B8%EA%B0%88-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C-(dh-yunjin))
 
 
 
