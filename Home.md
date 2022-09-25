@@ -10,7 +10,7 @@
 
 [1. 가스 낭비](https://github.com/LTaeng/DEX/wiki/1.-%EA%B0%80%EC%8A%A4-%EB%82%AD%EB%B9%84-(procfs-web3))
 
-[2. 수수료를 두 번 지급하는 문제 & 부분 유동성 제거 불가능 문제](https://github.com/LTaeng/DEX/wiki/2.-%EC%88%98%EC%88%98%EB%A3%8C%EB%A5%BC-%EB%91%90-%EB%B2%88-%EC%A7%80%EA%B8%89%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C-&-%EB%B6%80%EB%B6%84-%EC%9C%A0%EB%8F%99%EC%84%B1-%EC%A0%9C%EA%B1%B0-%EB%B6%88%EA%B0%80%EB%8A%A5-%EB%AC%B8%EC%A0%9C-(procfs-web3))
+[2. 교환 수수료를 탈취할 수 있는 문제 & 예치한 금액보다 많은 토큰을 탈취할 수 있는 문제](https://github.com/LTaeng/DEX/wiki/2.-%EA%B5%90%ED%99%98-%EC%88%98%EC%88%98%EB%A3%8C%EB%A5%BC-%ED%83%88%EC%B7%A8%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C-&-%EC%98%88%EC%B9%98%ED%95%9C-%EA%B8%88%EC%95%A1%EB%B3%B4%EB%8B%A4-%EB%A7%8E%EC%9D%80-%ED%86%A0%ED%81%B0%EC%9D%84-%ED%83%88%EC%B7%A8%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C-(procfs-web3))
 
 
 # [Eunyeong2](https://github.com/Eunyeong2/DEX)
