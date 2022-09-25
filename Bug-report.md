@@ -26,6 +26,6 @@
 
 # [dreamwooz3k](https://github.com/dreamwooz3k/wooz3k_dex)
 
-
+[1. LP 토큰 개수 조작 문제](https://github.com/LTaeng/DEX/wiki/1.-LP-%ED%86%A0%ED%81%B0-%EA%B0%9C%EC%88%98-%EC%A1%B0%EC%9E%91-%EB%AC%B8%EC%A0%9C)
 
 
