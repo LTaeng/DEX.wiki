@@ -40,3 +40,8 @@
 
 [1. 수수료 없이 swap할 수 있는 문제](https://github.com/LTaeng/DEX/wiki/1.-%EC%88%98%EC%88%98%EB%A3%8C-%EC%97%86%EC%9D%B4-swap%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%AC%B8%EC%A0%9C-(Kkyung123))
 
+[2. 유동성을 제거할 때 최소 설정 문제](https://github.com/LTaeng/DEX/wiki/2.-%EC%9C%A0%EB%8F%99%EC%84%B1%EC%9D%84-%EC%A0%9C%EA%B1%B0%ED%95%A0-%EB%95%8C-%EC%B5%9C%EC%86%8C-%EC%84%A4%EC%A0%95-%EB%AC%B8%EC%A0%9C-(Kkyung123))
+
+
+
+
