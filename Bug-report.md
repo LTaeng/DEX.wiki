@@ -10,3 +10,6 @@
 
 [1. 가스 낭비](https://github.com/LTaeng/DEX/wiki/1.-%EA%B0%80%EC%8A%A4-%EB%82%AD%EB%B9%84)
 
+[2. 수수료를 두 번 지급하는 문제 부분 유동성 제거 불가능 문제](https://github.com/LTaeng/DEX/wiki/2.-%EC%88%98%EC%88%98%EB%A3%8C%EB%A5%BC-%EB%91%90-%EB%B2%88-%EC%A7%80%EA%B8%89%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C---%EB%B6%80%EB%B6%84-%EC%9C%A0%EB%8F%99%EC%84%B1-%EC%A0%9C%EA%B1%B0-%EB%B6%88%EA%B0%80%EB%8A%A5-%EB%AC%B8%EC%A0%9C)
+
+
